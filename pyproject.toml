@@ -1,0 +1,17 @@
+[project]
+name = "algo-trading-system"
+version = "0.1.0"
+description = "Algorithmic trading system with Walk-Forward Optimization and paper trading"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ccxt>=4.5.52",
+    "joblib>=1.5.3",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.12",
+]
